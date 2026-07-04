@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My tasks — Task Tracker</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="app-shell">
+
+  <nav class="sidebar">
+    <div class="sidebar-brand">
+      <div class="brand-logo">T</div>
+      <div class="brand-name" style="color:var(--text-inverse);">Task Tracker<span style="color:var(--text-inverse-dim);">E2E Solutions</span></div>
+    </div>
+    <div class="sidebar-nav">
+      <div class="nav-eyebrow">Menu</div>
+      <a href="dashboard.html" class="nav-item">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>
+        Dashboard
+      </a>
+      <a href="task-view.html" class="nav-item active">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+        My tasks
+      </a>
+    </div>
+    <div class="sidebar-foot">Signed in as <strong style="color:var(--text-inverse);">Employee</strong></div>
+  </nav>
+
+  <div class="main-col">
+    <header class="topbar">
+      <div class="topbar-left">
+        <button class="hamburger" data-hamburger aria-label="Toggle menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+        <div>
+          <div class="page-title">My tasks</div>
+          <div class="page-sub">Tasks assigned to you by your reporting person.</div>
+        </div>
+      </div>
+      <div class="identity">
+        <div class="identity-text">
+          <div class="name">Priya Ramesh <span class="mono" style="color:var(--text-500); font-weight:500;">· E2E-021</span></div>
+          <div class="meta">Developer</div>
+        </div>
+        <div class="avatar">PR</div>
+      </div>
+    </header>
+
+    <div class="content">
+
+      <div class="task-list">
+
+        <div class="task-row st-pending" data-task-name="Fix lead-capture form validation">
+          <div class="task-main">
+            <div class="task-title">Fix lead-capture form validation</div>
+            <div class="task-meta">
+              <span>Assigned by: Sathish Vishnu</span>
+              <span>Due: 06 Jul, 6:00 PM</span>
+            </div>
+          </div>
+          <div class="status-track">
+            <button data-status="completed"><span class="dot"></span>Completed</button>
+            <button data-status="pending" class="is-active"><span class="dot"></span>Pending</button>
+            <button data-status="blocked"><span class="dot"></span>Blocked</button>
+          </div>
+        </div>
+
+        <div class="task-row st-blocked" data-task-name="Integrate staff performance API">
+          <div class="task-main">
+            <div class="task-title">Integrate staff performance API</div>
+            <div class="task-meta">
+              <span>Assigned by: Sathish Vishnu</span>
+              <span>Due: 05 Jul, 1:00 PM</span>
+            </div>
+          </div>
+          <div class="status-track">
+            <button data-status="completed"><span class="dot"></span>Completed</button>
+            <button data-status="pending"><span class="dot"></span>Pending</button>
+            <button data-status="blocked" class="is-active"><span class="dot"></span>Blocked</button>
+          </div>
+        </div>
+
+        <div class="task-row st-completed" data-task-name="Update Staff Profile page spacing">
+          <div class="task-main">
+            <div class="task-title">Update Staff Profile page spacing</div>
+            <div class="task-meta">
+              <span>Assigned by: Sathish Vishnu</span>
+              <span>Due: 03 Jul, 5:00 PM</span>
+            </div>
+          </div>
+          <div class="status-track">
+            <button data-status="completed" class="is-active"><span class="dot"></span>Completed</button>
+            <button data-status="pending"><span class="dot"></span>Pending</button>
+            <button data-status="blocked"><span class="dot"></span>Blocked</button>
+          </div>
+        </div>
+
+        <div class="task-row st-pending" data-task-name="Write unit tests for Pipeline view">
+          <div class="task-main">
+            <div class="task-title">Write unit tests for Pipeline view</div>
+            <div class="task-meta">
+              <span>Assigned by: Sathish Vishnu</span>
+              <span>Due: 08 Jul, 4:30 PM</span>
+            </div>
+          </div>
+          <div class="status-track">
+            <button data-status="completed"><span class="dot"></span>Completed</button>
+            <button data-status="pending" class="is-active"><span class="dot"></span>Pending</button>
+            <button data-status="blocked"><span class="dot"></span>Blocked</button>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sign in — Task Tracker</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="auth-shell">
+
+  <!-- Brand / context side -->
+  <aside class="auth-brandside">
+    <div class="brand-mark">
+      <div class="brand-logo">T</div>
+      <div class="brand-name">Task Tracker <span>E2E Solutions · internal</span></div>
+    </div>
+
+    <div class="rail-track">
+      <div class="rail-step">
+        <div>
+          <h4>One tracker, every team</h4>
+          <p>Development, Testing, Digital Marketing and HR all work on the same track — visibility scoped to what each role should see.</p>
+        </div>
+      </div>
+      <div class="rail-step">
+        <div>
+          <h4>Assign along the chain</h4>
+          <p>Leads assign within their own team. Admin and Manager can assign and view across the whole company.</p>
+        </div>
+      </div>
+      <div class="rail-step">
+        <div>
+          <h4>Status, at a glance</h4>
+          <p>Every task carries a signal — completed, pending or blocked — so nothing quietly stalls.</p>
+        </div>
+      </div>
+    </div>
+
+    <p class="auth-quote">Built for <b>CSC Anna Nagar</b> operations · Team B</p>
+  </aside>
+
+  <!-- Form side -->
+  <main class="auth-formside">
+    <div class="auth-card">
+      <h1>Sign in</h1>
+      <p class="auth-sub">Enter your employee ID and password to continue.</p>
+
+      <form data-login-form>
+        <div class="field">
+          <label for="empId">Employee ID</label>
+          <input type="text" id="empId" name="empId" placeholder="E2E-014" required>
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" placeholder="••••••••" required>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Sign in</button>
+      </form>
+
+      <p class="auth-switch">New here? <a href="register.html">Register an account</a></p>
+      <p class="auth-switch"><a href="dashboard.html">Skip to dashboard preview →</a></p>
+    </div>
+  </main>
+
+</div>
+
+<script>
+  document.querySelector("[data-login-form]").addEventListener("submit", function(e){
+    e.preventDefault();
+    window.location.href = "dashboard.html";
+  });
+</script>
+</body>
+</html>

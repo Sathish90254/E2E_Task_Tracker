@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Assign task — Task Tracker</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="app-shell">
+
+  <nav class="sidebar">
+    <div class="sidebar-brand">
+      <div class="brand-logo">T</div>
+      <div class="brand-name" style="color:var(--text-inverse);">Task Tracker<span style="color:var(--text-inverse-dim);">E2E Solutions</span></div>
+    </div>
+    <div class="sidebar-nav">
+      <div class="nav-eyebrow">Menu</div>
+      <a href="dashboard.html" class="nav-item" data-nav-for="dashboard">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>
+        Dashboard
+      </a>
+      <a href="task-assign-list.html" class="nav-item active" data-nav-for="assign">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        Task assign
+      </a>
+      <a href="task-view.html" class="nav-item" data-nav-for="view">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+        My tasks
+      </a>
+    </div>
+    <div class="sidebar-foot">Signed in as <strong data-role-label style="color:var(--text-inverse);">Admin</strong></div>
+  </nav>
+
+  <div class="main-col">
+    <header class="topbar">
+      <div class="topbar-left">
+        <button class="hamburger" data-hamburger aria-label="Toggle menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+        <div>
+          <div class="page-title">Assign a task</div>
+          <div class="page-sub"><a href="task-assign-list.html" style="color:var(--accent-600); font-weight:600;">← Back to roster</a></div>
+        </div>
+      </div>
+      <div class="identity">
+        <div class="identity-text">
+          <div class="name">Arun Kumar <span class="mono" style="color:var(--text-500); font-weight:500;">· E2E-014</span></div>
+          <div class="meta"><span data-role-label>Admin</span></div>
+        </div>
+        <div class="avatar">AK</div>
+      </div>
+    </header>
+
+    <div class="content">
+      <div class="card card-pad form-card">
+        <form data-assign-form>
+
+          <div class="field">
+            <label for="toName">To</label>
+            <input type="text" id="toName" data-to-field name="toName" placeholder="Employee name" required>
+          </div>
+
+          <div class="field">
+            <label for="taskDesc">Task</label>
+            <textarea id="taskDesc" name="taskDesc" placeholder="Describe the task in detail…" required></textarea>
+          </div>
+
+          <div class="form-grid">
+            <div class="field">
+              <label for="dueDate">Due date</label>
+              <input type="date" id="dueDate" name="dueDate" required>
+            </div>
+            <div class="field">
+              <label for="dueTime">Due time</label>
+              <input type="time" id="dueTime" name="dueTime" required>
+            </div>
+          </div>
+
+          <div class="form-grid">
+            <div class="field">
+              <label for="reportingTo">Reporting to</label>
+              <select id="reportingTo" name="reportingTo" required>
+                <option value="">Select</option>
+                <option>Sathish Vishnu — Team Lead</option>
+                <option>Project Manager</option>
+                <option>Admin</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="assignedBy">Assigned by</label>
+              <select id="assignedBy" name="assignedBy" required>
+                <option value="">Select</option>
+                <option>Arun Kumar — Team Lead (Developer)</option>
+                <option>Admin</option>
+                <option>Manager</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <a href="task-assign-list.html" class="btn btn-ghost">Cancel</a>
+            <button type="submit" class="btn btn-primary">Assign task</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

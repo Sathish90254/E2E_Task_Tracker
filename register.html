@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Register — Task Tracker</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="auth-shell">
+
+  <aside class="auth-brandside">
+    <div class="brand-mark">
+      <div class="brand-logo">T</div>
+      <div class="brand-name">Task Tracker <span>E2E Solutions · internal</span></div>
+    </div>
+
+    <div class="rail-track">
+      <div class="rail-step">
+        <div>
+          <h4>Tell us who you are</h4>
+          <p>Your role and designation decide what you can see and assign — set them correctly so access lines up from day one.</p>
+        </div>
+      </div>
+      <div class="rail-step">
+        <div>
+          <h4>Reporting-person roles</h4>
+          <p>Admin, Manager, HR and every Lead role fall under "Reporting person" — each still scoped to their own access rules.</p>
+        </div>
+      </div>
+      <div class="rail-step">
+        <div>
+          <h4>Ready in a minute</h4>
+          <p>An admin will confirm your account before you can sign in for the first time.</p>
+        </div>
+      </div>
+    </div>
+
+    <p class="auth-quote">Built for <b>CSC Anna Nagar</b> operations · Team B</p>
+  </aside>
+
+  <main class="auth-formside">
+    <div class="auth-card">
+      <h1>Create your account</h1>
+      <p class="auth-sub">Fill in your details to get access to the tracker.</p>
+
+      <form data-register-form>
+        <div class="field">
+          <label for="empName">Employee name</label>
+          <input type="text" id="empName" name="empName" placeholder="Full name" required>
+        </div>
+
+        <div class="field">
+          <label for="empId">Employee ID</label>
+          <input type="text" id="empId" name="empId" placeholder="E2E-014" required>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="role">Role</label>
+            <select id="role" name="role" required>
+              <option value="">Select role</option>
+              <option value="admin">Admin</option>
+              <option value="reporting">Reporting person</option>
+              <option value="employee">Employee</option>
+              <option value="intern">Intern</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="designation">Designation</label>
+            <select id="designation" name="designation" required>
+              <option value="">Select designation</option>
+              <option value="manager">Manager</option>
+              <option value="hr">HR</option>
+              <option value="tech_lead">Technical Lead</option>
+              <option value="team_lead_dev">Team Lead (Developer)</option>
+              <option value="developer">Software Developer</option>
+              <option value="testing_lead">Testing Lead</option>
+              <option value="tester">Testing</option>
+              <option value="dm_lead">Digital Marketing Lead</option>
+              <option value="dm_exec">Digital Marketing Executive</option>
+              <option value="intern">Intern</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" placeholder="••••••••" required>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block">Register</button>
+      </form>
+
+      <p class="auth-switch">Already have an account? <a href="login.html">Sign in</a></p>
+    </div>
+  </main>
+
+</div>
+
+<script>
+  document.querySelector("[data-register-form]").addEventListener("submit", function(e){
+    e.preventDefault();
+    window.location.href = "login.html";
+  });
+</script>
+</body>
+</html>
